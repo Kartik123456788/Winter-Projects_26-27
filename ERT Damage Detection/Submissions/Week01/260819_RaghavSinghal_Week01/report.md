@@ -16,7 +16,7 @@ Fitting the voltage data without a constant offset yields:
 * $\\sigma\_1 = 0.5033\\text{ S/m}$ (`0.5032877618 S/m`)
 * $\\sigma\_2 = 0.4147\\text{ S/m}$ (`0.4146645081 S/m`)
 
-!\[C1: Residuals without offset](figures/part\_c1\_residuals.png)
+![C1: Residuals without offset](figures/part\_c1\_residuals.png)
 
 ### C2. Residual Analysis (Without Offset)
 
@@ -42,7 +42,7 @@ Adding a constant voltage offset $v\_0$ to the model yields:
 
 *(Derived electric fields from the offset fit: $E\_1 = J/\\sigma\_1 = 16.3261\\text{ V/m}$ and $E\_2 = J/\\sigma\_2 = 27.0787\\text{ V/m}$.)*
 
-!\[C3: Residuals with offset](figures/part\_c3\_residuals.png)
+![C3: Residuals with offset](figures/part\_c3\_residuals.png)
 
 **Comparison with `noise\_std` and Model Choice:**
 With the offset included, all residuals fall randomly between roughly **$-7.8\\text{ mV}$** and **$+8.0\\text{ mV}$** around $0\\text{ mV}$ with no trend or kink at $x = 0.03\\text{ m}$. The residual RMS drops to $4.960\\text{ mV}$, which closely matches `noise\_std` (`\[FILL IN noise\_std \* 1000] mV`).
