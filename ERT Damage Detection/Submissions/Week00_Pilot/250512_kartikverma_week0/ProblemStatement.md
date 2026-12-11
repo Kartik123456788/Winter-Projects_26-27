@@ -1,7 +1,7 @@
 # Week 0 — Basic Practice Assignment
 
-Jenil Patel
-Jenil0729
+Kartik Verma
+Kartik123456788
 
 Answer the following questions and complete the Python task.
 
